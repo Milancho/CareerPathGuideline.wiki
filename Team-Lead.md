@@ -255,3 +255,5 @@ In addition, here I give 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀 𝗼𝗳 𝘀𝗼𝗺�
 - 𝘏𝘰𝘸 𝘢𝘳𝘦 𝘺𝘰𝘶 𝘨𝘰𝘪𝘯𝘨 𝘵𝘰 𝘢𝘱𝘱𝘳𝘰𝘢𝘤𝘩 𝘵𝘩𝘪𝘴 𝘴𝘪𝘵𝘶𝘢𝘵𝘪𝘰𝘯/𝘤𝘩𝘢𝘭𝘭𝘦𝘯𝘨𝘦?
 
 ## [Tips for managing your own career growth](https://terrybrown.me/posts/2022/tips-for-managing-your-own-career-growth/)
+## [𝗛𝗼𝘄 𝘁𝗼 𝗕𝗲𝗰𝗼𝗺𝗲 𝗮 𝗠𝗼𝗿𝗲 𝗘𝗳𝗳𝗲𝗰𝘁𝗶𝘃𝗲 𝗟𝗲𝗮𝗱𝗲𝗿](https://www.linkedin.com/posts/milanmilanovic_how-to-become-a-more-effective-leader-activity-6921902225057280000-K2G2?utm_source=share&utm_medium=member_desktop)
+
