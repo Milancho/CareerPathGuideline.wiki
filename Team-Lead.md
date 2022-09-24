@@ -79,6 +79,6 @@ Which books are on your software architecture bookshelf ? This is my recommendat
 
 [Home](https://getlighthouse.com/blog/) » [How To’s for Managers](https://getlighthouse.com/blog/category/how-tos-for-managers/)
 
-# The Top Manager Mistake That Causes Turnover (https://getlighthouse.com/blog/top-manager-mistake-causes-turnover/)
+# [The Top Manager Mistake That Causes Turnover](https://getlighthouse.com/blog/top-manager-mistake-causes-turnover/)
 
 
