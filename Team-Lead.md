@@ -76,3 +76,9 @@ Which books are on your software architecture bookshelf ? This is my recommendat
 
 13. [Just Enough Software Architecture: A Risk-Driven Approach](https://www.amazon.com/Just-Enough-Software-Architecture-Risk-Driven/dp/0984618104)
 14. [Clean Architecture: A Craftsman's Guide to Software Structure and Design (Robert C. Martin Series)](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164)
+
+[Home](https://getlighthouse.com/blog/) » [How To’s for Managers](https://getlighthouse.com/blog/category/how-tos-for-managers/)
+
+# The Top Manager Mistake That Causes Turnover (https://getlighthouse.com/blog/top-manager-mistake-causes-turnover/)
+
+
