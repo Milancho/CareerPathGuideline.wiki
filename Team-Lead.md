@@ -274,4 +274,6 @@ In addition, here I give 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀 𝗼𝗳 𝘀𝗼𝗺�
 ## [𝗛𝗼𝘄 𝘁𝗼 𝗕𝗲𝗰𝗼𝗺𝗲 𝗮 𝗠𝗼𝗿𝗲 𝗘𝗳𝗳𝗲𝗰𝘁𝗶𝘃𝗲 𝗟𝗲𝗮𝗱𝗲𝗿](https://www.linkedin.com/posts/milanmilanovic_how-to-become-a-more-effective-leader-activity-6921902225057280000-K2G2?utm_source=share&utm_medium=member_desktop)
 
 
+## [𝗪𝗵𝗮𝘁 𝗘𝘃𝗲𝗿𝘆 𝗖#/.𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗞𝗻𝗼𝘄 𝗶𝗻 𝟮𝟬𝟮𝟮](https://www.linkedin.com/posts/milanmilanovic_dotnet-csharp-microsoft-activity-6980036065122234368-Uonf?utm_source=share&utm_medium=member_desktop)
+
 
