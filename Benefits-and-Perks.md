@@ -6,6 +6,8 @@
 1. Presents for your work anniversary, birthday
 1. Remote or hybrid work model
 
+<hr/>
+
 1. Industry-leading healthcare
 1. Savings and investments
 1. Giving programs
