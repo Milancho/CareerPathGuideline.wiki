@@ -1,1 +1,1 @@
-Career Path Guideline :ghost:
+Career Path Guideline <div align = 'right'>:ghost:</div>
