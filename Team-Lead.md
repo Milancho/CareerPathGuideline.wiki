@@ -49,6 +49,11 @@ Developer Lead/Developer Manager
 1. 5 prednosti, 5 nedostatoci
 1. Nabroj raboti so sakas da gi postigni
 
+* [Software Engineer Qualification Levels](https://www.altexsoft.com/blog/business/software-engineer-qualification-levels-junior-middle-and-senior/)
+   * [Career Path Guideline](https://www.emitknowledge.com/career-path-guideline.html)
+   * [Мапирање на ИТ индустријата во .мк](https://it.mk/mapiranje-na-it-industrijata-vo-mk-2022/)
+   * [Software Roles and Titles](https://medium.com/javascript-scene/software-roles-and-titles-e3f0b69c410c)
+   * [List of all Job Roles, Job Titles in Software and IT Companies](https://www.devopsschool.com/blog/list-of-all-job-roles-job-titles-in-software-and-it-companies/)
 
 #### Software Engineer
    * [How to Give a Killer Presentation as a Software Engineer](https://www.linkedin.com/video/event/urn:li:ugcPost:6963059682483519488/)
