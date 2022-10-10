@@ -281,20 +281,6 @@ In addition, here I give 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀 𝗼𝗳 𝘀𝗼𝗺�
 
 ## [𝗪𝗵𝗮𝘁 𝗘𝘃𝗲𝗿𝘆 𝗖#/.𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗞𝗻𝗼𝘄 𝗶𝗻 𝟮𝟬𝟮𝟮](https://www.linkedin.com/posts/milanmilanovic_dotnet-csharp-microsoft-activity-6980036065122234368-Uonf?utm_source=share&utm_medium=member_desktop)
 
-
-### Things every Web Developer should know
-- HTML/CSS/JS
-- React||VueJs||Svelte||Angular
-- Git/Github
-- Browser DevTools
-- REST API
-- Authentication
-- MVC
-- SEO basics
-- UI/UX basics
-- master Google
-- Problem Solving
-- Tests
-- Deployment
-- DevOps basics
+## Measuring Engineering Productivity
+[How Uber is Measuring Engineering Productivity](https://newsletter.pragmaticengineer.com/p/uber-eng-productivity)
 
