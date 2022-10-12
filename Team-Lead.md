@@ -284,3 +284,5 @@ In addition, here I give 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀 𝗼𝗳 𝘀𝗼𝗺�
 ## Measuring Engineering Productivity
 [How Uber is Measuring Engineering Productivity](https://newsletter.pragmaticengineer.com/p/uber-eng-productivity)
 
+## [What is the difference between Junior, Middle and Senior developers/software engineers?](https://artelogic.net/blog/what-is-the-difference-between-junior-middle-and-senior-developers-software-engineers/)
+
