@@ -287,7 +287,7 @@ In addition, here I give 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀 𝗼𝗳 𝘀𝗼𝗺�
 ## [What is the difference between Junior, Middle and Senior developers/software engineers?](https://artelogic.net/blog/what-is-the-difference-between-junior-middle-and-senior-developers-software-engineers/)
 
 
-[𝗜𝗳 𝘆𝗼𝘂 𝗵𝗮𝘃𝗲 𝗶𝘀𝘀𝘂𝗲𝘀 𝘄𝗶𝘁𝗵 𝗽𝗿𝗶𝗼𝗿𝗶𝘁𝗶𝘇𝗶𝗻𝗴 𝘁𝗮𝘀𝗸𝘀, 𝘁𝗿𝘆 𝘁𝗵𝗶𝘀...](https://www.linkedin.com/posts/milanmilanovic_personaldevelopment-productivity-lifehack-activity-6986555621605036032-wrGU?utm_source=share&utm_medium=member_desktop)
+## [𝗜𝗳 𝘆𝗼𝘂 𝗵𝗮𝘃𝗲 𝗶𝘀𝘀𝘂𝗲𝘀 𝘄𝗶𝘁𝗵 𝗽𝗿𝗶𝗼𝗿𝗶𝘁𝗶𝘇𝗶𝗻𝗴 𝘁𝗮𝘀𝗸𝘀, 𝘁𝗿𝘆 𝘁𝗵𝗶𝘀...](https://www.linkedin.com/posts/milanmilanovic_personaldevelopment-productivity-lifehack-activity-6986555621605036032-wrGU?utm_source=share&utm_medium=member_desktop)
 
 𝗧𝗵𝗲 𝗘𝗶𝘀𝗲𝗻𝗵𝗼𝘄𝗲𝗿 𝗠𝗮𝘁𝗿𝗶𝘅 is a simple decision-making tool that helps you make the distinction between tasks that are important, not important, urgent, and not urgent. It splits tasks into four boxes that prioritize which tasks you should focus on first and which you should delegate or delete.
 
