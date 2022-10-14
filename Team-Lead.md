@@ -286,3 +286,20 @@ In addition, here I give 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀 𝗼𝗳 𝘀𝗼𝗺�
 
 ## [What is the difference between Junior, Middle and Senior developers/software engineers?](https://artelogic.net/blog/what-is-the-difference-between-junior-middle-and-senior-developers-software-engineers/)
 
+
+[𝗜𝗳 𝘆𝗼𝘂 𝗵𝗮𝘃𝗲 𝗶𝘀𝘀𝘂𝗲𝘀 𝘄𝗶𝘁𝗵 𝗽𝗿𝗶𝗼𝗿𝗶𝘁𝗶𝘇𝗶𝗻𝗴 𝘁𝗮𝘀𝗸𝘀, 𝘁𝗿𝘆 𝘁𝗵𝗶𝘀...](https://www.linkedin.com/posts/milanmilanovic_personaldevelopment-productivity-lifehack-activity-6986555621605036032-wrGU?utm_source=share&utm_medium=member_desktop)
+
+𝗧𝗵𝗲 𝗘𝗶𝘀𝗲𝗻𝗵𝗼𝘄𝗲𝗿 𝗠𝗮𝘁𝗿𝗶𝘅 is a simple decision-making tool that helps you make the distinction between tasks that are important, not important, urgent, and not urgent. It splits tasks into four boxes that prioritize which tasks you should focus on first and which you should delegate or delete.
+
+It is created by 𝗗𝘄𝗶𝗴𝗵𝘁 𝗗. 𝗘𝗶𝘀𝗲𝗻𝗵𝗼𝘄𝗲𝗿, American military officer, but popularized by Stephen R Covey in his famous book "7 Habits of Highly Effective People". How it works, it has actually four quadrants on two dimensions, is something urgent or important. Urgent taks means that it requires immediate attention and important task means that those activities have an outcome that leads to us achieving goals.
+
+The four quadrants:
+
+𝟭. 𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁 & 𝗨𝗿𝗴𝗲𝗻𝘁 (𝗗𝗼): this task requires immediate attention, which means "do it now" (e.g., something you can to below 2mins).
+
+𝟮. 𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁 & 𝗻𝗼𝘁 𝗨𝗿𝗴𝗲𝗻𝘁 (𝗦𝗰𝗵𝗲𝗱𝘂𝗹𝗲): these tasks have not fixed deadline, but they bring you to your long-term goals. You should spend the most time here.
+
+𝟯. 𝗡𝗼𝘁 𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗲𝗻𝘁 & 𝗨𝗿𝗴𝗲𝗻𝘁 (𝗗𝗲𝗹𝗲𝗴𝗮𝘁𝗲): these tasks need to be done, but they usually drain your energy. Try to delegate them as they are not important.
+
+𝟰. 𝗡𝗼𝘁 𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘆 & 𝗡𝗼𝘁 𝗨𝗿𝗴𝗲𝗻𝘁 (𝗗𝗲𝗹𝗲𝘁𝗲): these activities only distract you from your goals and not add anything to your value, e.g., watching TV and similar. Try to limit them.
+
