@@ -304,5 +304,5 @@ The four quadrants:
 𝟰. 𝗡𝗼𝘁 𝗜𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘆 & 𝗡𝗼𝘁 𝗨𝗿𝗴𝗲𝗻𝘁 (𝗗𝗲𝗹𝗲𝘁𝗲): these activities only distract you from your goals and not add anything to your value, e.g., watching TV and similar. Try to limit them.
 
 
-## [How to Learn Software Design and Architecture | The Full-stack Software Design & Architecture Map](How to Learn Software Design and Architecture | The Full-stack Software Design & Architecture Map)
+## [How to Learn Software Design and Architecture | The Full-stack Software Design & Architecture Map](https://khalilstemmler.com/articles/software-design-architecture/full-stack-software-design/)
 
