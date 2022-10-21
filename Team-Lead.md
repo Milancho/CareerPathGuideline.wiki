@@ -306,3 +306,7 @@ The four quadrants:
 
 ## [How to Learn Software Design and Architecture | The Full-stack Software Design & Architecture Map](https://khalilstemmler.com/articles/software-design-architecture/full-stack-software-design/)
 
+## Dr. Milan Milanović
+1. [𝗜𝗳 𝘆𝗼𝘂'𝗿𝗲 𝗮 𝗹𝗲𝗮𝗱𝗲𝗿 𝘄𝗵𝗼 𝗰𝗮𝗿𝗲𝘀 𝗮𝗯𝗼𝘂𝘁 𝘆𝗼𝘂𝗿 𝗽𝗲𝗼𝗽𝗹𝗲...](https://www.linkedin.com/posts/milanmilanovic_%3F%3F-%3F%3F%3F%3F%3F-%3F-%3F%3F%3F%3F%3F%3F-%3F%3F%3F-%3F%3F%3F%3F%3F-activity-6989087572404654080-4ssH?utm_source=share&utm_medium=member_desktop)
+
+
